@@ -1,0 +1,405 @@
+{
+  "impact_high": [],
+  "impact_low": [
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "bf49061a-dc95-4b08-bdc2-093dd7f7d9bd"
+      ],
+      "db2_ids": [
+        "e9dcc4b2-fabb-4600-8998-61a39cc6a616"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1513",
+        "description": "Fabricaci\u00f3n de calzado",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "79ed059b-4704-4d94-9f33-fd6a9727ca66"
+      ],
+      "db2_ids": [
+        "15b70011-87c2-4939-97e3-ed78e791b707"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "2013",
+        "description": "Fabricaci\u00f3n de pl\u00e1sticos en formas primarias",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "cfe44a98-438e-43da-97c5-f08bff434065"
+      ],
+      "db2_ids": [
+        "a1f9715c-38f3-4fee-8566-e5c1af572b99"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1430",
+        "description": "Fabricaci\u00f3n de art\u00edculos de punto y ganchillo",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "d64e505c-7a2a-4a6a-883e-33a0ad3ee823"
+      ],
+      "db2_ids": [
+        "e898e441-45a3-435c-a9ce-f7de95b22e41"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "2014",
+        "description": "Fabricaci\u00f3n de caucho sint\u00e9tico en formas primarias",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "087ed17f-0a3b-4bd4-ab4c-ec4e38e66f7d"
+      ],
+      "db2_ids": [
+        "7ec9fc3f-7857-499a-9cd7-93ceb8ea7c39"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1391",
+        "description": "Fabricaci\u00f3n de tejidos de punto y ganchillo",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "38263563-9408-4feb-a6ee-9ee33de4ecdd"
+      ],
+      "db2_ids": [
+        "d5505874-5c1f-4478-9fb7-ff888b0e0cea"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1702",
+        "description": "Fabricaci\u00f3n de papel y cart\u00f3n ondulado (corrugado) y de envases de papel y cart\u00f3n",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "e8d4b27a-222c-4611-8996-f2b94524adba"
+      ],
+      "db2_ids": [
+        "155c0806-f5a5-4cdd-98e8-9cf377771788"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1512",
+        "description": "Fabricaci\u00f3n de art\u00edculos de viaje, bolsos de mano y art\u00edculos similares de cuero, y art\u00edculos de talabarter\u00eda y guarnicioner\u00eda",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "5a71c59a-54f3-403d-81db-8b25d6d460b3"
+      ],
+      "db2_ids": [
+        "04993ede-0972-488e-a855-2edc69c3ca4f"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "0020",
+        "description": "Pensionados",
+        "level": 0,
+        "category": "Otros",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "6523f17d-680a-432f-b100-12fbe9c179b0"
+      ],
+      "db2_ids": [
+        "b00201ae-14f3-478e-a34e-4323cf02ea30"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1410",
+        "description": "Confecci\u00f3n de prendas de vestir, excepto prendas de piel",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "33a8af40-4145-4155-9ebe-8bee59c5042a"
+      ],
+      "db2_ids": [
+        "8955f3f2-5816-410b-b6d1-9747c96ec67c"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1392",
+        "description": "Confecci\u00f3n de art\u00edculos con materiales textiles, excepto prendas de vestir",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "08c0e4d6-8f95-44a4-8470-fddedb2dbc5b"
+      ],
+      "db2_ids": [
+        "fcd2e58a-6096-4f41-aba0-a56c1a56038b"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1394",
+        "description": "Fabricaci\u00f3n de cuerdas, cordeles, cables, bramantes y redes",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "9d8c5be8-86bd-41e3-bfbf-7c520f1ea162"
+      ],
+      "db2_ids": [
+        "e8eeefe8-e232-4272-9050-56c8557fb9c2"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1690",
+        "description": "Fabricaci\u00f3n de otros productos de madera; fabricaci\u00f3n de art\u00edculos de corcho, cester\u00eda y esparter\u00eda",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "69428e51-4a92-4bd9-bb09-28953b8c4d5b"
+      ],
+      "db2_ids": [
+        "e7c9872c-2a5e-4661-9a37-1a80983b588b"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1312",
+        "description": "Tejedur\u00eda de productos textiles",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "2237c7c6-6bb7-48ea-b767-279f5f150968"
+      ],
+      "db2_ids": [
+        "fcce473b-fd1b-427e-99cb-e4ef8ce0b183"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1921",
+        "description": "Fabricaci\u00f3n de productos de la refinaci\u00f3n del petr\u00f3leo",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "45d686b7-1c9c-4eb7-886b-358d18c89b57"
+      ],
+      "db2_ids": [
+        "2101e39f-8eed-4527-9be6-73db0131bb78"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1701",
+        "description": "Fabricaci\u00f3n de pulpas (pastas) celul\u00f3sicas; papel y cart\u00f3n",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "8c6ff1c5-0a8c-41b8-b990-2f2b22f4843a"
+      ],
+      "db2_ids": [
+        "027d915d-70b1-4d17-99a8-6c1337e71dc6"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1393",
+        "description": "Fabricaci\u00f3n de tapetes y alfombras para pisos",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "4b1ee014-c7b7-43ca-89fe-cf0387b51a6d"
+      ],
+      "db2_ids": [
+        "2cfa36e5-5683-4bf4-bfc8-2fcc9cb3e40f"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "0082",
+        "description": "Personas naturales subsidiadas por terceros",
+        "level": 0,
+        "category": "Otros",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "b22550f2-b2f6-4500-b334-759903489d5f"
+      ],
+      "db2_ids": [
+        "39465df1-8589-4310-9034-de02b4a3a38d"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1311",
+        "description": "Preparaci\u00f3n e hilatura de fibras textiles",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "d68071b5-4052-482e-a2e4-ac7ab98d31c1"
+      ],
+      "db2_ids": [
+        "73b2801b-1586-4896-b7e2-b9803a19bfdb"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1811",
+        "description": "Actividades de impresi\u00f3n",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    },
+    {
+      "table": "stakeholder.ciiu",
+      "impact": "LOW",
+      "reason": "SAME_DATA_DIFFERENT_ID",
+      "db1_ids": [
+        "3aaf3be2-25d1-4d68-9a39-0dbd24838156"
+      ],
+      "db2_ids": [
+        "3f7224ab-7722-4e3d-836f-c19cd6e54ba3"
+      ],
+      "data": {
+        "audit_status": "C",
+        "code": "1033",
+        "description": "Elaboraci\u00f3n de aceites y grasas de origen animal",
+        "level": 0,
+        "category": "Industria",
+        "is_active": true,
+        "geographic_location_id": "6be8dbe5-8d36-457e-bb02-3ffa699db1a6"
+      }
+    }
+  ]
+}

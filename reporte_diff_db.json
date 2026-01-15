@@ -1,0 +1,305 @@
+[
+  {
+    "type": "index",
+    "status": "DIFFERENT",
+    "key": [
+      "tax",
+      "Tax-Tree-UQ-Member-MemberTree-StakeholderTree"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "MISSING_IN_DB1",
+    "key": [
+      "national_transport",
+      "NationalTransport-Vehicledriver-UQ-Member-MemberVehicle"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "MISSING_IN_DB2",
+    "key": [
+      "national_transport",
+      "nationaltransport_transportproductinventorylink_uq_member_produ"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "DIFFERENT",
+    "key": [
+      "core",
+      "Core-Treevalue-UQ-Member-TreeField-Name"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "MISSING_IN_DB1",
+    "key": [
+      "account_receivable",
+      "AccountReceivable-Customerdetail-UQ-Customer-Name"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "MISSING_IN_DB2",
+    "key": [
+      "national_transport",
+      "nationaltransport_vehicledriver_uq_member_vehicle_idx"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "DIFFERENT",
+    "key": [
+      "account_receivable",
+      "AccountReceivable-Invoicetaxstakeholder-UQ-Member-Invoice-Tax"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "MISSING_IN_DB1",
+    "key": [
+      "national_transport",
+      "NationalTransport-Transportproductinventorylink-UQ-Member-Trans"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "DIFFERENT",
+    "key": [
+      "account_receivable",
+      "AccountReceivable-Productprice-UQ-Member-PriceListType-Product"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "MISSING_IN_DB2",
+    "key": [
+      "account_receivable",
+      "account_receivable_productprice_uq_member_price_period_idx"
+    ]
+  },
+  {
+    "type": "index",
+    "status": "DIFFERENT",
+    "key": [
+      "account_receivable",
+      "AccountReceivable-Invoicetaxproduct-UQ-Member-InvoiceDetail-Tax"
+    ]
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "public.django_migrations"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "stakeholder.ciiu"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "business_model.member_configuration"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "users.action"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.country"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "business_model.member"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.currency"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.entity_catal"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.postgres_data_type"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.choice_field"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.view_type"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.component"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "core.tree_hash"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.country_currency"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "core.financial_class"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "core.tree_field"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "core.tree_struct"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "core.tree_value"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.menu"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.page"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.type_service"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "insurance.coverage_type"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "insurance.insurance_branch"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "insurance.insurance_branch_type"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "insurance.policy_type"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "insurance.validity_type"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "tax.class"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "tax.range"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "accounting.plan_type"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "accounting.global_account"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "accounting.account_class"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "docs.credential"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "docs.system_credential"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "docs.provider_member"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "history.directive"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.tariff_classification"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "language.language"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "language.front_variable"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "language.language_dict"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "account_receivable.customer_detail"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.json_migration"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "system.rule_utils"
+  },
+  {
+    "type": "table_data",
+    "status": "DIFFERENT",
+    "key": "notifications.email_content"
+  }
+]

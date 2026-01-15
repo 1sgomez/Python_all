@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+"""
+Test script to verify the icon function works with the updated schema functionality.
+"""
+
+import os
+import sys
+import django
+
+# Setup Django environment
+sys.path.append('/home/santiagogomez/Developer/Work/Fail-Fast/Stone-Django')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'backend.settings')
+django.setup()
+
+from backend.db.controllers.function import sql_exec_function
+
+def test_icon_function():
+    """Test that the icon function works correctly."""
+
+    print("Testing icon function...")
+
+    try:
+        # Create a mock request object with the necessary parameters
+        class MockRequest:
+            def __init__(self):
+                self.data = {'record_id': 'test_record'}
+                self.query_params = None
+
+        mock_request = MockRequest()
+
+        # Test the icon function
+        result = sql_exec_function('fn__get__icon', mock_request.data)
+
+        if result.error:
+            print(f"✗ Icon function failed: {result.message}")
+            return False
+        else:
+            print(f"✓ Icon function succeeded: {result.message}")
+            return True
+
+    except Exception as e:
+        print(f"✗ Icon function test failed with exception: {str(e)}")
+        import traceback
+        traceback.print_exc()
+        return False
+
+if __name__ == '__main__':
+    success = test_icon_function()
+    sys.exit(0 if success else 1)
