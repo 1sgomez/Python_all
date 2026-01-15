@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-core
+langchain-community
+langchain-anthropic
+langgraph
+ipython
+python-dotenv
+psycopg2-binary
+ijson
